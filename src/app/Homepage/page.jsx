@@ -29,8 +29,7 @@ export default function Homepage() {
         >
           <Image src="/assets/love.jpg" width={500} height={500} alt="love" className="grid place-items-center"/>
         </motion.div>
-      </main>
-   
+      </main> 
     </>
   );
 }

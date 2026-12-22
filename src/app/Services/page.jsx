@@ -26,12 +26,11 @@ export default function Service() {
     'Two hours',
     'Three Looks',
     'Seven edits',
-    '5% off next shoot w/referral',
+    '10% off next shoot w/referral',
   ];
 
   return (
     <>
-     
       <div className="flex relative text-center  md:text-left xl:flex-row xl:px-10 min-h-screen xl:space-y-0 xl:ml-10 snap-center">
         <h3 className="absolute ml-8 top-20 items-center uppercase tracking-[20px] text-2xl text-red-800">
           Services
@@ -45,7 +44,6 @@ export default function Service() {
         </div>
 
       </div>
-   
     </>
   );
 }
