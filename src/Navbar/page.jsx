@@ -14,7 +14,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="flex justify-end space-x-2 mt-12 xl:mr-6 text-slate-700 font-thin uppercase tracking-[2px]">
+      <nav className="flex justify-end space-x-1 mt-12 xl:mr-5 text-slate-700 font-thin uppercase tracking-[1px]">
         {links.map((link) => (
           <Link
             key={link.href}
